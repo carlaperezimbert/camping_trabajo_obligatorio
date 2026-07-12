@@ -39,9 +39,9 @@ public class Camping {
         return true;
     }
 
-    public boolean registrarEgreso(int idEstadia) {
+    public boolean registrarEgreso(Alojamiento alojamiento) {
         for (Estadia e : estadias) {
-            if (e.getId() == idEstadia && e.isActiva()) {
+            if (e.getAlojamiento().equals(alojamiento) && e.isActiva()) {
                 e.finalizar();
                 return true;
             }
@@ -69,14 +69,14 @@ public class Camping {
         System.out.println("CABAÑAS LIBRES:");
         for (Cabania c : cabanias) {
             if (estaLibreEnFecha(c, fecha)) {
-                System.out.println("Cabaña " + c.getId());
+                System.out.println("Cabaña " + c.getIdentificador());
             }
         }
 
         System.out.println("PARCELAS LIBRES:");
         for (Parcela p : parcelas) {
             if (estaLibreEnFecha(p, fecha)) {
-                System.out.println("Parcela " + p.getId());
+                System.out.println("Parcela " + p.getIdentificador());
             }
         }
     }
@@ -124,7 +124,7 @@ public class Camping {
 
         for (Estadia e : estadias) {
             if (e.getAlojamiento() instanceof Cabania) {
-                totalDias += e.calcularCantidadDias();
+                totalDias += e.calcularCantidadDeDias();
                 cantidad++;
             }
         }
@@ -142,7 +142,7 @@ public class Camping {
 
         for (Estadia e : estadias) {
             if (e.getAlojamiento() instanceof Parcela) {
-                totalDias += e.calcularCantidadDias();
+                totalDias += e.calcularCantidadDeDias();
                 cantidad++;
             }
         }
@@ -163,6 +163,24 @@ public class Camping {
             }
         }
         return true;
+    }
+
+    public Cabania buscarCabania(String letra) {
+        for (Cabania c : cabanias) {
+            if (c.getIdentificador().equalsIgnoreCase(letra)) {
+                return c;
+            }
+        }
+        return null;
+    }
+
+    public Parcela buscarParcela(int numero) {
+        for (Parcela p : parcelas) {
+            if (p.getId() == numero) {
+                return p;
+            }
+        }
+        return null;
     }
 
     public ArrayList<Cabania> getCabanias() {
