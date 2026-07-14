@@ -8,6 +8,7 @@ public class Titular {
     private boolean esUruguayo;
     private String numeroTarjetaCredito;
 
+    //CONSTRUCTOR
     public Titular(String nombreCompleto, String numeroDocumento, String numeroTelefono, boolean esUruguayo, String numeroTarjetaCredito) {
         this.nombreCompleto = nombreCompleto;
         this.numeroDocumento = numeroDocumento;
@@ -16,6 +17,7 @@ public class Titular {
         this.numeroTarjetaCredito = numeroTarjetaCredito;
     }
 
+    //SELECTORES
     public String getNombreCompleto() {
         return nombreCompleto;
     }
@@ -36,23 +38,4 @@ public class Titular {
         return numeroTarjetaCredito;
     }
 
-    public void setNombreCompleto(String nombreCompleto) {
-        this.nombreCompleto = nombreCompleto;
-    }
-
-    public void setNumeroDocumento(String numeroDocumento) {
-        this.numeroDocumento = numeroDocumento;
-    }
-
-    public void setNumeroTelefono(String numeroTelefono) {
-        this.numeroTelefono = numeroTelefono;
-    }
-
-    public void setEsUruguayo(boolean esUruguayo) {
-        this.esUruguayo = esUruguayo;
-    }
-
-    public void setNumeroTarjetaCredito(String numeroTarjetaCredito) {
-        this.numeroTarjetaCredito = numeroTarjetaCredito;
-    }
 }

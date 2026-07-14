@@ -4,14 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e0609de7-f4b7-4079-9682-984d0f5b279a" name="Changes" comment="">
+    <list default="true" id="e0609de7-f4b7-4079-9682-984d0f5b279a" name="Changes" comment="Se agregan clases faltantes.">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/modelo/Alojamiento.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/modelo/Alojamiento.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/modelo/Cabania.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/modelo/Cabania.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/modelo/Camping.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/modelo/Camping.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/modelo/Estadia.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/modelo/Estadia.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/modelo/Parcela.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/modelo/Parcela.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/org/example/modelo/Titular.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/modelo/Titular.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -60,6 +55,14 @@
       <option name="presentableId" value="Default" />
       <updated>1783634255285</updated>
     </task>
+    <task id="LOCAL-00001" summary="Se agregan clases faltantes.">
+      <created>1783892285149</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1783892285149</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -72,5 +75,9 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Se agregan clases faltantes." />
+    <option name="LAST_COMMIT_MESSAGE" value="Se agregan clases faltantes." />
   </component>
 </project>
